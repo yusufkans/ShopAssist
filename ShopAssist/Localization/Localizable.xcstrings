@@ -1,0 +1,53 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "HEMEN BAŞLA" : {
+
+    },
+    "home_page_head_title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask to Expert!"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uzmana Sor!"
+          }
+        }
+      }
+    },
+    "Ne satın almak istiyorsunuz?" : {
+
+    },
+    "Özel bir ürün mü arıyorsunuz?" : {
+
+    },
+    "Sonraki" : {
+
+    },
+    "Sorular yüklenemedi" : {
+
+    },
+    "Tamam" : {
+
+    },
+    "Tamamla" : {
+
+    },
+    "Uzman'a Sor!" : {
+
+    },
+    "Yanıtlar: %@" : {
+
+    }
+  },
+  "version" : "1.0"
+}

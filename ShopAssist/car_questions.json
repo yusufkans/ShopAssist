@@ -1,0 +1,161 @@
+{
+  "questions": [
+    {
+      "id": "budget",
+      "text": "Tahmini bütçeniz nedir?",
+      "type": "single",
+      "options": [
+        "≤ 500 000 ₺",
+        "500 000 ₺ – 1 000 000 ₺",
+        "1 000 000 ₺ – 1 500 000 ₺",
+        "≥ 1 500 000 ₺"
+      ]
+    },
+    {
+      "id": "payment_method",
+      "text": "Ödeme yönteminiz nedir?",
+      "type": "single",
+      "options": ["Peşin", "Kredi", "Kısmen peşin + kredi"]
+    },
+    {
+      "id": "new_or_used",
+      "text": "Araç sıfır mı yoksa ikinci el mi olsun?",
+      "type": "single",
+      "options": ["Sıfır", "İkinci el", "Fark etmez"]
+    },
+    {
+      "id": "body_type",
+      "text": "Tercih ettiğiniz kasa tipi hangisi?",
+      "type": "single",
+      "options": [
+        "Hatchback",
+        "Sedan",
+        "SUV / Crossover",
+        "Station Wagon",
+        "MPV",
+        "Fark etmez"
+      ]
+    },
+    {
+      "id": "seating_capacity",
+      "text": "En az kaç koltuk ihtiyacınız var?",
+      "type": "single",
+      "options": ["2", "4", "5", "7+", "Fark etmez"]
+    },
+    {
+      "id": "primary_usage",
+      "text": "Aracı ağırlıklı olarak nerede kullanacaksınız?",
+      "type": "single",
+      "options": [
+        "Şehir içi (kısa mesafe)",
+        "Şehirler arası / uzun yol",
+        "Karışık"
+      ]
+    },
+    {
+      "id": "annual_km",
+      "text": "Yıllık tahmini kilometre?",
+      "type": "single",
+      "options": ["< 10 000 km", "10 000 – 20 000 km", "20 000 – 30 000 km", "> 30 000 km"]
+    },
+    {
+      "id": "fuel_type",
+      "text": "Tercih ettiğiniz yakıt türü?",
+      "type": "single",
+      "options": ["Benzin", "Dizel", "Hibrit", "Elektrik", "Fark etmez"]
+    },
+    {
+      "id": "transmission",
+      "text": "Vites tipi tercihiniz nedir?",
+      "type": "single",
+      "options": ["Otomatik", "Manuel", "Fark etmez"]
+    },
+    {
+      "id": "must_have_features",
+      "text": "Mutlaka olmasını istediğiniz özellikler (birden çok seçilebilir):",
+      "type": "multiple",
+      "options": [
+        "Apple CarPlay / Android Auto",
+        "Geri görüş kamerası",
+        "Panoramik cam tavan",
+        "Adaptif hız sabitleyici",
+        "Isıtmalı koltuklar",
+        "Kablosuz şarj"
+      ]
+    },
+    {
+      "id": "brand_preferences",
+      "text": "Tercih ettiğiniz markalar (birden çok seçilebilir):",
+      "type": "multiple",
+      "options": [
+        "Toyota",
+        "Honda",
+        "Hyundai",
+        "Renault",
+        "Volkswagen",
+        "BMW",
+        "Hiçbiri / Fark etmez"
+      ]
+    },
+    {
+      "id": "brand_exclusions",
+      "text": "Kesinlikle istemediğiniz markalar var mı? (birden çok seçilebilir)",
+      "type": "multiple",
+      "options": [
+        "Toyota",
+        "Honda",
+        "Hyundai",
+        "Renault",
+        "Volkswagen",
+        "BMW",
+        "Yok"
+      ]
+    },
+    {
+      "id": "maintenance_importance",
+      "text": "Bakım/servis maliyeti sizin için ne kadar önemli?",
+      "type": "single",
+      "options": ["1 (Önemsiz)", "2", "3", "4", "5 (Çok önemli)"]
+    },
+    {
+      "id": "resale_importance",
+      "text": "İkinci el değeri sizin için ne kadar önemli?",
+      "type": "single",
+      "options": ["1", "2", "3", "4", "5"]
+    },
+    {
+      "id": "safety_importance",
+      "text": "Güvenlik donanımları önceliğiniz nedir?",
+      "type": "single",
+      "options": ["1", "2", "3", "4", "5"]
+    },
+    {
+      "id": "parking_constraints",
+      "text": "Park alanı kısıtınız var mı?",
+      "type": "single",
+      "options": ["Geniş park alanım var", "Sınırlı park alanım var", "Sokak/yer buldukça", "Fark etmez"]
+    },
+    {
+      "id": "purchase_timeframe_weeks",
+      "text": "Aracı ne kadar sürede satın almayı planlıyorsunuz?",
+      "type": "single",
+      "options": ["1 – 2 hafta", "3 – 4 hafta", "1 – 2 ay", "2 aydan uzun"]
+    },
+    {
+      "id": "location_city",
+      "text": "Araç satın alma lokasyonunuz (şehir) neresi?",
+      "type": "open"
+    },
+    {
+      "id": "color_preference",
+      "text": "Öncelikli renk tercihiniz var mı?",
+      "type": "single",
+      "options": ["Beyaz", "Siyah", "Gri / Gümüş", "Mavi", "Kırmızı", "Fark etmez"]
+    },
+    {
+      "id": "additional_info",
+      "text": "Belirtmek istediğiniz başka bir tercih veya not var mı?",
+      "type": "open"
+    }
+  ]
+}
